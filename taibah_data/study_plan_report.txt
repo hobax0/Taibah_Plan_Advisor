@@ -1,4 +1,4 @@
-STUDENT_HEADER;4510821;Ehab Al-Shathili;Computer Science (CS);3;true
+STUDENT_HEADER;111111111;Ehab Al-Shathili;Computer Science (CS);3;true
 TRANSCRIPT_LOG;[EQUATED] CS111 - Programming I (Fundamentals) (4 hrs | Grade: 4.75) <- Equated from CIS111
 TRANSCRIPT_LOG;[COMPLETED] MATH101 - Calculus I (3 hrs | Grade: 4.50) (Completed at Taibah CCSE)
 RECOMMENDED_NEXT;CS113;Programming II (Object-Oriented);4
